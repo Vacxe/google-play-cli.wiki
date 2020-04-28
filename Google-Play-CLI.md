@@ -13,3 +13,5 @@ List of commands:
 * bundles
 * deobfuscationfiles
 * tracks
+* reviews
+* orders
