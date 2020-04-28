@@ -14,4 +14,5 @@ List of commands:
 * deobfuscationfiles
 * tracks
 * reviews
+* internalappsharingartifacts
 * orders
