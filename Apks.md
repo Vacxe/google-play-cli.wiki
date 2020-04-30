@@ -1,10 +1,14 @@
-1.`apks list`
+1.`list`
 
 _Parameters_: 
 
 No
 
-2.`apks upload`
+Example: 
+
+`apks list --key service_account.json --packageName <com.my.package>`
+
+2.`upload`
 
 _Parameters_: 
 
