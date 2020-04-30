@@ -10,7 +10,7 @@ Example of usage
 
 List of commands:
 * [apks](apks)
-* bundles
+* [bundles](bundles)
 * deobfuscationfiles
 * details
 * expansionfiles
