@@ -9,10 +9,14 @@ Example of usage
 `apks list --key service_account.json --packageName com.my.app`
 
 List of commands:
-* [apks](apks)
-* bundles
-* deobfuscationfiles
-* tracks
-* reviews
-* internalappsharingartifacts
-* orders
+[apks](apks)
+bundles
+deobfuscationfiles
+details, expansionfiles
+images
+listings
+testers
+tracks
+reviews
+internalappsharingartifacts
+orders
