@@ -18,6 +18,6 @@ List of commands:
 * listings
 * testers
 * tracks
-* reviews
+* [reviews](reviews)
 * internalappsharingartifacts
 * orders
