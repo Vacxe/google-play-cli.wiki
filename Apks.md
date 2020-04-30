@@ -1,4 +1,4 @@
-1. `apks list`
+1.`apks list`
 
 _Parameters_: 
 
