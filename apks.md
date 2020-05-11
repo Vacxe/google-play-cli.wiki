@@ -6,7 +6,7 @@ No
 
 Example: 
 
-`apks list --key service_account.json --packageName <com.my.package>`
+`apks list --config service_account.json --packageName <com.my.package>`
 ***
 2.`upload`
 
@@ -16,4 +16,4 @@ _Parameters_:
 
 Example: 
 
-`apks list --key service_account.json --packageName <com.my.package> --apk path/to/my.apk`
+`apks list --config service_account.json --packageName <com.my.package> --apk path/to/my.apk`
