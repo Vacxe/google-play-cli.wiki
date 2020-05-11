@@ -6,7 +6,7 @@ No
 
 Example: 
 
-`bundles list --key service_account.json --packageName <com.my.package>`
+`bundles list --config service_account.json --packageName <com.my.package>`
 ***
 2.`upload`
 
@@ -18,4 +18,4 @@ _Parameters_:
 
 Example: 
 
-`bundles upload --key service_account.json --packageName <com.my.package> --bundle path/to/bundle`
+`bundles upload --config service_account.json --packageName <com.my.package> --bundle path/to/bundle`
