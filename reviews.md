@@ -12,7 +12,7 @@ _Parameters_:
 
 Example: 
 
-`reviews list --key service_account.json --packageName <com.my.package>`
+`reviews list --config service_account.json --packageName <com.my.package>`
 ***
 2.`get`
 
@@ -24,7 +24,7 @@ _Parameters_:
 
 Example: 
 
-`reviews get --key service_account.json --packageName <com.my.package> --reviewId <reviewId>`
+`reviews get --config service_account.json --packageName <com.my.package> --reviewId <reviewId>`
 
 ***
 
@@ -40,4 +40,4 @@ _Parameters_:
 
 Example: 
 
-`reviews reply --key service_account.json --packageName <com.my.package> --reviewId <reviewId> --replyText "My reply"`
+`reviews reply --config service_account.json --packageName <com.my.package> --reviewId <reviewId> --replyText "My reply"`
